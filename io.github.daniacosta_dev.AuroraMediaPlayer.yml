@@ -88,8 +88,8 @@ modules:
       - install -Dm755 yt-dlp /app/bin/yt-dlp
     sources:
       - type: file
-        url: https://github.com/yt-dlp/yt-dlp/releases/download/2026.10.26/yt-dlp
-        sha256: e51e69e89489f199530f13d32a4342da3ddb2cf34842f364603a066db05afbf3
+        url: https://github.com/yt-dlp/yt-dlp/releases/download/2026.12.06/yt-dlp
+        sha256: 72dc239eb5d7706361f166198753981d5353ef2d44672d0a5034a57ce595b26d
         dest-filename: yt-dlp
         x-checker-data:
           type: json
